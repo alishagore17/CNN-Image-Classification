@@ -35,10 +35,10 @@ pip install -r requirements.txt
 python train.py
 ```
 
-Default training is configured for up to 30 epochs with early stopping (patience 5). It will not stop before 10 epochs. You can customize:
+Default training is configured for up to 10 epochs with early stopping (patience 5). It will not stop before 10 epochs. You can customize:
 
 ```bash
-python train.py --epochs 30 --batch-size 128 --patience 5
+python train.py --epochs 10 --batch-size 128 --patience 5
 ```
 
 CIFAR-10 is downloaded automatically into `data/` on first run. The training split uses random horizontal flips, rotations, and small random zoom/scale changes. Validation and test images are not augmented.
